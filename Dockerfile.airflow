@@ -1,0 +1,8 @@
+
+# Imagen oficial de Apache Airflow 3.4.0 con Python 3.12
+FROM apache/airflow:3.4.0-python3.12
+
+# Instalar el proveedor de AWS y la librería para consumir APIs HTTP
+RUN pip install --no-cache-dir \
+    apache-airflow-providers-amazon==9.40.0 \
+    requests
